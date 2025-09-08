@@ -5,7 +5,9 @@
         ".github": true,
     },
     "workbench.editorAssociations": {
-        "{git}:/**/*.{arr}": "default"
+        "{git,gitlens,github}:/**/*.{arr}": "default",
+        "{git,gitlens}:/**/*.{arr}": "default",
+        "*.arr": "pyret-parley.cpo"
     },
     "pyret-parley.defaultContext": "dcic2024"
 }
